@@ -1,0 +1,9 @@
+{
+  "Configurations": [
+    {
+      "Config": "FAN",
+      "Version": "1.0.0",
+      "URL": "https://raw.githubusercontent.com/keerthiii4/esp32OTA/main/app.ino.bin"
+    }
+  ]
+}
